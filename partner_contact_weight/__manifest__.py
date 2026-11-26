@@ -3,7 +3,7 @@
 {
     "name": "Partner Contact Weight",
     "summary": "Provide contact weight",
-    "version": "17.0.1.0.0",
+    "version": "20.0.1.0.0",
     "category": "Health",
     "website": "https://github.com/OCA/partner-contact",
     "author": "Ursa Information Systems, Odoo Community Association (OCA)",

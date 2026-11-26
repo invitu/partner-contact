@@ -12,6 +12,6 @@ class ResPartner(models.Model):
         string="Weight UoM",
         comodel_name="uom.uom",
         domain=lambda self: [
-            ("category_id", "=", self.env.ref("uom.product_uom_categ_kgm").id)
+            ("id", "child_of", self.env.ref("uom.product_uom_gram").id)
         ],
     )
